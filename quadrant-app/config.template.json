@@ -1,0 +1,29 @@
+{
+  "port": 18421,
+  "defaultAi": "antigravity",
+  "vaultName": "四象限工作台",
+  "vaultRoot": "{{VAULT_ROOT_JSON}}",
+  "aiWorkdir": "{{VAULT_ROOT_JSON}}",
+  "folders": [
+    "{{VAULT_ROOT_JSON}}",
+    "{{VAULT_ROOT_JSON}}\\00_总控台",
+    "{{VAULT_ROOT_JSON}}\\01_关系库"
+  ],
+  "rootAgents": "{{VAULT_ROOT_JSON}}\\AGENTS.md",
+  "hubAgents": "{{VAULT_ROOT_JSON}}\\00_总控台\\AGENTS.md",
+  "relationAgents": "{{VAULT_ROOT_JSON}}\\01_关系库\\AGENTS.md",
+  "remPy": "{{TOOLS_DIR_JSON}}\\rem.py",
+  "remCmd": "{{TOOLS_DIR_JSON}}\\rem.cmd",
+  "wxArchivePy": "{{TOOLS_DIR_JSON}}\\wx_archive.py",
+  "wxArchiveCmd": "{{TOOLS_DIR_JSON}}\\wx-archive.cmd",
+  "wxExportRoots": [
+    "{{WX_EXPORT_DIR_JSON}}"
+  ],
+  "wechatArchive": true,
+  "geminiWebUrl": "https://gemini.google.com/app",
+  "geminiCliCommand": "gemini",
+  "pythonExe": "{{PYTHON_EXE_JSON}}",
+  "antigravityExe": "{{ANTIGRAVITY_EXE_JSON}}",
+  "dsExe": "{{DS_EXE_JSON}}",
+  "workbuddyExe": "{{WORKBUDDY_EXE_JSON}}"
+}

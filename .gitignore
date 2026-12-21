@@ -1,0 +1,15 @@
+# 个人数据 / 运行产物（绝不提交）
+vaults/
+Wechat text/
+导出/
+backups/
+quadrant-app/config.json
+quadrant-app/widget-state.json
+quadrant-app/widget-error.log
+安装记录.md
+tools/ad_groups.txt
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,89 @@
+filters:
+  and:
+    - file.inFolder("01_关系库/人物")
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: 人物
+  status:
+    displayName: 状态
+  friction_stage:
+    displayName: 摩擦刻度
+  wechat_remark:
+    displayName: 微信备注
+  source:
+    displayName: 认识来源
+  role:
+    displayName: 业务与职务线索
+  city:
+    displayName: 城市
+  last_contact:
+    displayName: 最近互动
+  next_step:
+    displayName: 下一步
+  tags:
+    displayName: 标签
+views:
+  - type: table
+    name: 跟进中
+    filters:
+      and:
+        - status == "跟进中"
+    order:
+      - file.name
+      - friction_stage
+      - wechat_remark
+      - role
+      - last_contact
+      - next_step
+  - type: table
+    name: 全部人物
+    filters:
+      and:
+        - status != "待填写"
+    order:
+      - file.name
+      - status
+      - friction_stage
+      - wechat_remark
+      - source
+      - role
+      - city
+      - last_contact
+      - next_step
+  - type: table
+    name: 按来源圈子分组
+    filters:
+      and:
+        - status != "待填写"
+    groupBy:
+      property: source
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - friction_stage
+      - role
+      - last_contact
+  - type: table
+    name: 主动推进的下一步
+    filters:
+      and:
+        - next_step != ""
+        - next_step.startsWith("触发") == false
+    order:
+      - file.name
+      - next_step
+      - status
+      - friction_stage
+      - last_contact
+  - type: table
+    name: 触发式机会（遇到再找）
+    filters:
+      and:
+        - next_step.startsWith("触发")
+    order:
+      - file.name
+      - next_step
+      - role
+      - last_contact

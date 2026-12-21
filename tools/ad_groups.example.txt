@@ -1,0 +1,7 @@
+# 广告/福利/推广群过滤名单（示例）
+# 用法：复制本文件为同目录的 ad_groups.txt，一行写一个群名（需与微信里群名完全一致，可带 emoji）。
+# export_all.py 与 build_text_archive.py 会自动读取 tools\ad_groups.txt 并跳过这些群；不建该文件则导出全部群。
+#
+# 示例：
+# XX 福利群 7
+# XX 粉丝福利 3 群
